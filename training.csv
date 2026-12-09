@@ -1,0 +1,101 @@
+text,category
+zomato,Food
+swiggy,Food
+restaurant,Food
+cafe,Food
+meal,Food
+lunch,Food
+dinner,Food
+pizza,Food
+bakery,Food
+tea,Food
+amazon,Shopping
+flipkart,Shopping
+myntra,Shopping
+clothing,Shopping
+shoes,Shopping
+shopping,Shopping
+electronics,Shopping
+shirt,Shopping
+ajio,Shopping
+retail,Shopping
+bmtc,Transport
+uber,Transport
+ola,Transport
+metro,Transport
+bus,Transport
+train,Transport
+taxi,Transport
+rapido,Transport
+railway,Transport
+parking,Transport
+petrol,Fuel
+diesel,Fuel
+indian oil,Fuel
+bpcl,Fuel
+hp petrol,Fuel
+fuel station,Fuel
+shell,Fuel
+gasoline,Fuel
+petrol pump,Fuel
+essar,Fuel
+college fees,Education
+tuition,Education
+books,Education
+course,Education
+exam fee,Education
+university,Education
+school,Education
+stationery,Education
+udemy,Education
+training,Education
+hospital,Health
+pharmacy,Health
+doctor,Health
+clinic,Health
+medicine,Health
+lab test,Health
+medical,Health
+apollo,Health
+diagnostic,Health
+dentist,Health
+rent,Housing
+landlord,Housing
+apartment rent,Housing
+house rent,Housing
+lease,Housing
+maintenance,Housing
+housing society,Housing
+room rent,Housing
+hostel rent,Housing
+property rent,Housing
+electricity,Utilities
+bescom,Utilities
+water bill,Utilities
+internet,Utilities
+jio,Utilities
+recharge,Utilities
+broadband,Utilities
+gas bill,Utilities
+airtel,Utilities
+mobile bill,Utilities
+bigbasket,Groceries
+dmart,Groceries
+vegetables,Groceries
+grocery,Groceries
+milk,Groceries
+rice,Groceries
+supermarket,Groceries
+blinkit,Groceries
+zepto,Groceries
+fruit,Groceries
+transfer,Other
+unknown merchant,Other
+gift,Other
+donation,Other
+cash withdrawal,Other
+miscellaneous,Other
+personal payment,Other
+unclassified,Other
+friend payment,Other
+service charge,Other
