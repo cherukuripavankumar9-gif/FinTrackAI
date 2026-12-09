@@ -2,7 +2,7 @@
 
 A modern browser-based personal finance management application built with HTML, CSS, and JavaScript. Features include AI-based expense categorization, SMS transaction analysis, CSV import/export, budget monitoring, financial dashboards, and a smart financial assistant.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/version-1.0.0-blue](https://img.shields.io/badge/version-1.0.0-blue)" alt="Version">   \<img src="[https://img.shields.io/badge/HTML5-orange?logo=html5](https://img.shields.io/badge/HTML5-orange?logo=html5)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-blue?logo=css3](https://img.shields.io/badge/CSS3-blue?logo=css3)" alt="CSS3">   \<img src="[https://img.shields.io/badge/JavaScript-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Machine_Learning-Naive_Bayes-green](https://img.shields.io/badge/Machine_Learning-Naive_Bayes-green)" alt="Machine Learning">   \<img src="[https://img.shields.io/badge/Deployment-GitHub_Pages-black?logo=github](https://img.shields.io/badge/Deployment-GitHub_Pages-black?logo=github)" alt="GitHub Pages"> \</p>
+
 
 ---
 
@@ -105,11 +105,9 @@ FinTrackAI/
 │
 ├── README.md           # Project documentation
 │
-└── assets/             # Optional website screenshots
-    ├── dashboard.png
-    ├── transactions.png
-    ├── budget.png
-    └── assistant.png
+└── CSV/             # Data File
+    ├── sample.csv
+    └── training.csv
 ```
 
 ---
@@ -270,10 +268,4 @@ The project helps users organize financial transactions, monitor monthly budgets
 
 ---
 
-\<p align="center">
-&#x20; \<b>💰 FinTrack AI\</b>
-&#x20; \<br>
-&#x20; Track Smart. Spend Wisely. Manage Better.
-&#x20; \<br>\<br>
-&#x20; Developed as part of the Portfolio Building Projects 2026 initiative.
-\</p>
+ Developed as part of the Portfolio Building Projects 2026 initiative.
